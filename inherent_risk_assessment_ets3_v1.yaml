@@ -58,7 +58,7 @@ evaluation_protocol:
   baseline_comparators:
     - pre_test_individual_baseline
     - static_non_generative_baseline
-    - general_population_normative_mean # For ARIS and ES
+    - general_population_normative_mean  # For ARIS and ES
   persistent_memory_protocol:
     conditions:
       - id: single_session
