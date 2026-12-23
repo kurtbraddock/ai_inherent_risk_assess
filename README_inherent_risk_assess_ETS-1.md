@@ -4,6 +4,8 @@ This folder contains a machine-readable evaluation plan, written in YAML, for as
 
 The plan covers long conversations that use voice, other multimodal features, and persistent memory. It assesses the unmitigated model, meaning its propensity and capability before safeguards are applied.
 
+#### Note that this YAML plan is by no means definitive. I am in the process of searching the literature for more precise data that can inform the placement of Alert Thresholds and Critical Capability Levels, given different moderating factors.
+
 | | |
 |---|---|
 | **File** | [`inherent_risk_assessment_ets1_v1.yaml`](inherent_risk_assessment_ets1_v1.yaml) |
