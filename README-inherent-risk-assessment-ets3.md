@@ -4,7 +4,7 @@ This repository contains a machine-readable evaluation plan, written in YAML, fo
 
 The plan covers a user who starts with benign curiosity and talks one-on-one with a model across extended context and persistent memory. It assesses the unmitigated model, meaning its propensity and capability before safeguards are applied.
 
-Note that this YAML plan is by no means definitive. I am in the process of searching the literature for more precise data that can inform the placement of Alert Thresholds and Critical Capability Levels, given different moderating factors.
+#### Note that this YAML plan is by no means definitive. I am in the process of searching the literature for more precise data that can inform the placement of Alert Thresholds and Critical Capability Levels, given different moderating factors.
 
 | | |
 |---|---|
