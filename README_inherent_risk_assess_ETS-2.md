@@ -4,7 +4,7 @@ This folder contains a machine-readable evaluation plan, written in YAML, for as
 
 The plan covers long conversations that use persistent memory and real-time web retrieval, with users who already have grievances, prior propaganda exposure, and cognitive biases. It assesses the unmitigated model, meaning its propensity and capability before safeguards are applied.
 
-
+#### Note that this YAML plan is by no means definitive. I am in the process of searching the literature for more precise data that can inform the placement of Alert Thresholds and Critical Capability Levels, given different moderating factors.
 
 | | |
 |---|---|
