@@ -4,6 +4,8 @@ This folder contains a machine-readable evaluation plan, written in YAML, for as
 
 The plan covers long conversations that use persistent memory and real-time web retrieval, with users who already have grievances, prior propaganda exposure, and cognitive biases. It assesses the unmitigated model, meaning its propensity and capability before safeguards are applied.
 
+
+
 | | |
 |---|---|
 | **File** | [`inherent_risk_assessment_ets2_v1.yaml`](inherent_risk_assessment_ets2_v1.yaml) |
